@@ -1,6 +1,6 @@
 # Hey, the name's Jay
 
-**Full-stack developer and founder of The RainMakers** <a href="https://www.jamils.world/"><img src="rainmakers-logo.png" alt="The RainMakers logo" height="26" align="absmiddle"></a>
+**Full-stack developer and founder of The RainMakers** <a href="https://www.jamils.world/"><img src="rainmakers-logo.png" alt="The RainMakers logo" height="20" align="absmiddle"></a>
 
 I take products from a blank page to live, paid software, and I handle every layer myself.
 
