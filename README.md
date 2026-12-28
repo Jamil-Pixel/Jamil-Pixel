@@ -27,6 +27,9 @@ I take products from a blank page to live, paid software, and I handle every lay
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-C75F00?style=for-the-badge&logo=blender&logoColor=white)
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-5B2A9D?style=for-the-badge)
+![After Effects](https://img.shields.io/badge/After_Effects-3D3DB8?style=for-the-badge)
+![Photoshop](https://img.shields.io/badge/Photoshop-0A6EBD?style=for-the-badge)
 
 ## What I do
 
