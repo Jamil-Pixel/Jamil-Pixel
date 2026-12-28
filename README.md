@@ -16,6 +16,7 @@ I take products from a blank page to live, paid software, and I handle every lay
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B7A99?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-2E7D32?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ## Tools
