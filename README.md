@@ -42,6 +42,11 @@ I take products from a blank page to live, paid software, and I handle every lay
 - **Payments:** subscriptions, billing and member access
 - **Launch:** hosting, testing, automated builds and releases
 - **Design:** interfaces, branding, motion and video
+- **Security:** securing software at every scale, from small tools to enterprise-grade platforms
+  - **Access:** secure sign-in, user permissions and server-side checks
+  - **Data:** encryption, hashed credentials and locked-down databases
+  - **Defence:** rate limiting, input validation and hardened APIs
+  - **Testing:** thinking like an attacker to find weak spots before someone else does
 
 ## Beyond the code
 
