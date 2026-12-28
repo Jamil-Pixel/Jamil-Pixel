@@ -22,6 +22,8 @@ I take products from a blank page to live, paid software, and I handle every lay
 ## Tools
 
 ![Node.js](https://img.shields.io/badge/Node.js-417E38?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1F7A53?style=for-the-badge&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-C2570C?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
