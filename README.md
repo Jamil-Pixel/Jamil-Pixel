@@ -8,7 +8,7 @@
 
 <p><picture><source media="(max-width: 600px)" srcset="./assets/phone-4-40d8e834.svg"><img alt="Security: securing software at every scale, from small tools to enterprise-grade platforms. Access: secure sign-in, user permissions and server-side checks. Data: encryption, hashed credentials and locked-down databases. Defence: rate limiting, input validation and hardened APIs. Testing: thinking like an attacker to find weak spots before someone else does." src="./assets/readme-aura-component-4-c79aacd8.svg"></picture></p>
 
-<p><picture><source media="(max-width: 600px)" srcset="./assets/phone-5-af221b5e.svg"><img alt="Languages: JavaScript, TypeScript, React, Python, PHP, SQL, HTML5, CSS, Tailwind CSS, Shell. Tools: Node.js, Supabase, Cloudflare, Framer, Shopify, WebGL, Blender, DaVinci Resolve, Premiere Pro, After Effects, Photoshop." src="./assets/readme-aura-component-5-cf96888b.svg"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="./assets/phone-5-358e2ab4.svg"><img alt="Languages: JavaScript, TypeScript, React, Python, PHP, SQL, HTML5, CSS, Tailwind CSS, Shell. Tools: Node.js, Supabase, Cloudflare, Framer, Shopify, WebGL, Blender, DaVinci Resolve, Premiere Pro, After Effects, Photoshop." src="./assets/readme-aura-component-5-ffc0e1ad.svg"></picture></p>
 
 <p><picture><source media="(max-width: 600px)" srcset="./assets/phone-6-29ea57b5.svg"><img alt="Certifications. Security and web: Ethical Hacker (Cisco), Developer (Framer). AI: Claude Code 101, AI Fluency for Builders and Claude 101 (Anthropic), AI Leadership (OpenAI), AI Literacy (IBM). Marketing: Partner, Ads Certified, Ads Measurement and Sales (Google), Advertising (Meta), Advertising (TikTok)." src="./assets/readme-aura-component-6-32653c21.svg"></picture></p>
 
