@@ -2,11 +2,11 @@
 
 ![I take products from a blank page to live, paid software, and I handle every layer myself. £8M+ revenue for clients. 9 years in performance marketing.](./assets/readme-aura-component-1-9ac59606.svg)
 
-![What I do. AI: custom MCP servers that let Claude and ChatGPT take real actions inside a product. Desktop: apps for Mac and Windows. Payments: subscriptions, billing and member access.](./assets/readme-aura-component-2-0d5b877d.svg)
+![What I do. AI: custom MCP servers that let Claude and ChatGPT take real actions inside a product. Desktop: apps for Mac and Windows. Payments: subscriptions, billing and member access.](./assets/readme-aura-component-2-e8fd9fba.svg)
 
-![Front end: responsive web apps, landing pages, animation and interactive 3D. Back end: APIs, databases, user accounts and permissions. Launch: hosting, testing, automated builds and releases. Design: interfaces, branding, motion and video.](./assets/readme-aura-component-3-0b71cb90.svg)
+![Front end: responsive web apps, landing pages, animation and interactive 3D. Back end: APIs, databases, user accounts and permissions. Launch: hosting, testing, automated builds and releases. Design: interfaces, branding, motion and video.](./assets/readme-aura-component-3-f97043ce.svg)
 
-![Security: securing software at every scale, from small tools to enterprise-grade platforms. Access: secure sign-in, user permissions and server-side checks. Data: encryption, hashed credentials and locked-down databases. Defence: rate limiting, input validation and hardened APIs. Testing: thinking like an attacker to find weak spots before someone else does.](./assets/readme-aura-component-4-905abcd8.svg)
+![Security: securing software at every scale, from small tools to enterprise-grade platforms. Access: secure sign-in, user permissions and server-side checks. Data: encryption, hashed credentials and locked-down databases. Defence: rate limiting, input validation and hardened APIs. Testing: thinking like an attacker to find weak spots before someone else does.](./assets/readme-aura-component-4-c79aacd8.svg)
 
 ![Languages: JavaScript, TypeScript, React, Python, PHP, SQL, HTML5, CSS, Tailwind CSS, Shell. Tools: Node.js, Supabase, Cloudflare, Framer, Shopify, WebGL, Blender, DaVinci Resolve, Premiere Pro, After Effects, Photoshop.](./assets/readme-aura-component-5-cf96888b.svg)
 
